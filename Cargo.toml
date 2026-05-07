@@ -1,0 +1,23 @@
+[package]
+name = "s3-fzf"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "A native terminal fuzzy finder for S3 objects"
+license = "MIT"
+
+[dependencies]
+aws-config = "1"
+aws-sdk-s3 = "1"
+aws-types = "1"
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.29"
+nucleo-matcher = "0.3"
+ratatui = "0.29"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
